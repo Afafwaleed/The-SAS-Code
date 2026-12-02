@@ -1,0 +1,147 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          title1 'Stat669 --- Afaf Alharbi';
+4          title2 'PROJECT --- ';
+5          data stroke;
+6                        infile datalines dsd;
+7                        input  gender $   hypertension $ heart_disease $ smoking_status $ stroke $;
+8              datalines;
+69         ;
+70         run;
+NOTE: DATA WORK.STROKE
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: The data set WORK.STROKE has 60 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+71
+72         ********Verify Data Properly Read into SAS Data Set stroke*********;
+73
+74         proc print     data=stroke ;
+75                        title3 'Verify Data Properly Read into SAS Data Set stroke';
+76         run;
+NOTE: PROC PRINT data=WORK.STROKE
+
+NOTE: PROC PRINT completed: 60 observations printed, 5 variables
+
+NOTE: There were 60 observations read from the data set WORK.STROKE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+77         ********Droping observation related to unkown *********;
+78         data new_stroke;
+79           set stroke;
+80            if smoking_status='Unknown' then delete;
+81         run;
+NOTE: DATA WORK.NEW_STROKE
+
+
+NOTE: There were 60 observations read from the data set WORK.STROKE.
+NOTE: The data set WORK.NEW_STROKE has 46 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+82         ********Verify Data The New Data Set stroke Without "unkown"response *********;
+83
+84         proc print     data= new_stroke;
+85                        title3 ' The New Dataset Properly Read into SAS Without Observations related to (Unknown) ';
+86         run;
+NOTE: PROC PRINT data=WORK.NEW_STROKE
+
+NOTE: PROC PRINT completed: 46 observations printed, 5 variables
+
+NOTE: There were 46 observations read from the data set WORK.NEW_STROKE.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+87         ********Droping observation related to Other *********;
+88         data ST;
+89           set new_stroke;
+90            if gender='Other' then delete;
+91         run;
+NOTE: DATA WORK.ST
+
+
+NOTE: There were 46 observations read from the data set WORK.NEW_STROKE.
+NOTE: The data set WORK.ST has 46 observations and 5 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+92         ********Verify Data The New Data Set  Without "Other"response *********;
+93
+94         proc print     data= ST;
+95                        title3 ' The New Dataset Properly Read into SAS Without Observations related to (Other)';
+96         run;
+NOTE: PROC PRINT data=WORK.ST
+
+NOTE: PROC PRINT completed: 46 observations printed, 5 variables
+
+NOTE: There were 46 observations read from the data set WORK.ST.
+NOTE: PROC PRINT elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+97
+98
+99         ********Tables to Study The Association between Smoking Status & having Stroke *******;
+100        proc freq data=ST;
+101          tables smoking_status*stroke ;
+102          title3 ' First Part:Table to Study The Association between Smoking Status & having Stroke ';
+103        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+104
+105        ********Tables to Study The Association between Smoking Status & having Stroke With respect to gender*******;
+106        proc sort data=ST;
+107          by gender;
+108        run;
+NOTE: PROC SORT data=WORK.ST
+
+NOTE: There were 46 observations read from the data set WORK.ST.
+NOTE: The data set WORK.ST has 46 observations and 5 variables.
+NOTE: PROC SORT statement used.
+109
+110        proc freq data=ST;
+111         by gender;
+112          tables smoking_status*stroke ;
+113          title3 ' Third Part:Table to Study The Association between Smoking Status & having Stroke with respect to Gender ';
+114        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+115
+116        ********Tables to Study The Homogentity between Smoking Status & having Stroke With respect to hypertension*******;
+117        proc sort data=ST;
+118          by hypertension;
+119        run;
+NOTE: PROC SORT data=WORK.ST
+
+NOTE: There were 46 observations read from the data set WORK.ST.
+NOTE: The data set WORK.ST has 46 observations and 5 variables.
+NOTE: PROC SORT statement used.
+120        proc freq data=ST;
+121          by hypertension;
+122          tables smoking_status*stroke ;
+123          title3 ' Third Part:Table to Study The Association between Smoking Status & having Stroke with respect to Hypertension';
+124        run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+125
+126        ********Tables to Study The Homogentity between Smoking Status & having Stroke With respect to heart disease*******;
+127        proc sort data=ST;
+128          by heart_disease;
+129        run;
+NOTE: PROC SORT data=WORK.ST
+
+NOTE: There were 46 observations read from the data set WORK.ST.
+NOTE: The data set WORK.ST has 46 observations and 5 variables.
+NOTE: PROC SORT statement used.
+130        proc freq data=ST;
+131        by heart_disease;
+132           tables smoking_status*stroke  / missing out=heart_disease;
+133         title3 ' Third Part:Table to Study The Association between Smoking Status & having Stroke with respect to Heart disease';
+134        run;
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.HEART_DISEASE has 10 observations and 5 variables.
+NOTE: PROC FREQ statement used.

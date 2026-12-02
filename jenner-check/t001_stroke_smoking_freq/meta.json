@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_stroke_smoking_freq",
+  "source_file": "Project_Biostat.sas",
+  "source_blob_sha": "74462d03de2cd872bfd089dc19ab1876cf2d57b6",
+  "source_commit": "6caf779d3bfe3fef2c019456fda45f1941a19f1f",
+  "notes": "Stroke smoking-status x stroke PROC FREQ workflow; stroke.csv read replaced by 60 inline mock rows (infile datalines dsd); the PROC SORT with no BY statement omitted; all other steps unchanged."
+}
