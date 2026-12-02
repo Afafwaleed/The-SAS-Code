@@ -1,0 +1,419 @@
+                                                Stat669 --- Afaf Alharbi         04:27 Wednesday, December 2, 2026     1
+                                                      PROJECT --- 
+                                   Verify Data Properly Read into SAS Data Set stroke
+
+                                                              heart_     smoking_
+                             Obs    gender    hypertension    disease     status     stroke
+
+                               1    Female         0             1       never sm      0
+                               2    Male           0             0       formerly      0
+                               3    Male           1             1       never sm      0
+                               4    Male           1             0       never sm      0
+                               5    Male           1             0       formerly      0
+                               6    Other          0             0       Unknown       0
+                               7    Male           0             0       never sm      0
+                               8    Female         0             0       never sm      0
+                               9    Female         1             0       Unknown       1
+                              10    Female         0             0       formerly      0
+                              11    Male           0             1       smokes        1
+                              12    Female         0             0       Unknown       0
+                              13    Female         0             1       Unknown       0
+                              14    Male           0             0       smokes        1
+                              15    Female         0             0       smokes        1
+                              16    Male           0             0       Unknown       0
+                              17    Female         0             0       Unknown       0
+                              18    Male           0             1       never sm      0
+                              19    Female         0             0       Unknown       1
+                              20    Female         0             0       Unknown       1
+                              21    Female         0             1       smokes        1
+                              22    Female         1             0       formerly      0
+                              23    Male           0             0       formerly      0
+                              24    Female         0             0       smokes        0
+                              25    Male           1             0       smokes        0
+                              26    Male           1             1       Unknown       1
+                              27    Female         0             1       Unknown       0
+                              28    Male           0             0       Unknown       0
+                              29    Male           0             0       never sm      0
+                              30    Male           0             0       never sm      0
+                              31    Male           1             0       smokes        0
+                              32    Female         1             0       never sm      1
+                              33    Female         1             1       smokes        0
+                              34    Male           0             0       smokes        1
+                              35    Male           0             0       smokes        0
+                              36    Male           0             0       smokes        0
+                              37    Male           0             0       smokes        0
+                              38    Male           0             1       formerly      0
+                              39    Female         0             0       never sm      0
+                              40    Female         0             0       smokes        1
+                              41    Female         0             0       formerly      0
+                              42    Male           1             0       smokes        0
+                              43    Female         0             1       smokes        0
+                              44    Male           1             0       Unknown       0
+                              45    Female         0             0       Unknown       1
+                              46    Female         0             0       formerly      0
+                              47    Male           0             1       formerly      1
+                              48    Female         0             0       never sm      0
+                              49    Male           0             1       formerly      0
+                              50    Male           0             0       smokes        0
+                              51    Female         0             1       formerly      0
+                              52    Female         1             1       formerly      0
+                              53    Male           1             0       never sm      0
+                              54    Male           0             1       never sm      0
+                              55    Female         1             0       never sm      0
+                              56    Male           0             0       never sm      1
+                              57    Male           0             1       smokes        0
+                              58    Female         1             1       formerly      0
+                              59    Male           1             0       Unknown       0
+                              60    Female         1             0       never sm      0
+
+                                                Stat669 --- Afaf Alharbi         04:27 Wednesday, December 2, 2026     2
+                                                      PROJECT --- 
+                    The New Dataset Properly Read into SAS Without Observations related to (Unknown) 
+
+                                                              heart_     smoking_
+                             Obs    gender    hypertension    disease     status     stroke
+
+                               1    Female         0             1       never sm      0
+                               2    Male           0             0       formerly      0
+                               3    Male           1             1       never sm      0
+                               4    Male           1             0       never sm      0
+                               5    Male           1             0       formerly      0
+                               6    Male           0             0       never sm      0
+                               7    Female         0             0       never sm      0
+                               8    Female         0             0       formerly      0
+                               9    Male           0             1       smokes        1
+                              10    Male           0             0       smokes        1
+                              11    Female         0             0       smokes        1
+                              12    Male           0             1       never sm      0
+                              13    Female         0             1       smokes        1
+                              14    Female         1             0       formerly      0
+                              15    Male           0             0       formerly      0
+                              16    Female         0             0       smokes        0
+                              17    Male           1             0       smokes        0
+                              18    Male           0             0       never sm      0
+                              19    Male           0             0       never sm      0
+                              20    Male           1             0       smokes        0
+                              21    Female         1             0       never sm      1
+                              22    Female         1             1       smokes        0
+                              23    Male           0             0       smokes        1
+                              24    Male           0             0       smokes        0
+                              25    Male           0             0       smokes        0
+                              26    Male           0             0       smokes        0
+                              27    Male           0             1       formerly      0
+                              28    Female         0             0       never sm      0
+                              29    Female         0             0       smokes        1
+                              30    Female         0             0       formerly      0
+                              31    Male           1             0       smokes        0
+                              32    Female         0             1       smokes        0
+                              33    Female         0             0       formerly      0
+                              34    Male           0             1       formerly      1
+                              35    Female         0             0       never sm      0
+                              36    Male           0             1       formerly      0
+                              37    Male           0             0       smokes        0
+                              38    Female         0             1       formerly      0
+                              39    Female         1             1       formerly      0
+                              40    Male           1             0       never sm      0
+                              41    Male           0             1       never sm      0
+                              42    Female         1             0       never sm      0
+                              43    Male           0             0       never sm      1
+                              44    Male           0             1       smokes        0
+                              45    Female         1             1       formerly      0
+                              46    Female         1             0       never sm      0
+
+                                                Stat669 --- Afaf Alharbi         04:27 Wednesday, December 2, 2026     3
+                                                      PROJECT --- 
+                     The New Dataset Properly Read into SAS Without Observations related to (Other)
+
+                                                              heart_     smoking_
+                             Obs    gender    hypertension    disease     status     stroke
+
+                               1    Female         0             1       never sm      0
+                               2    Male           0             0       formerly      0
+                               3    Male           1             1       never sm      0
+                               4    Male           1             0       never sm      0
+                               5    Male           1             0       formerly      0
+                               6    Male           0             0       never sm      0
+                               7    Female         0             0       never sm      0
+                               8    Female         0             0       formerly      0
+                               9    Male           0             1       smokes        1
+                              10    Male           0             0       smokes        1
+                              11    Female         0             0       smokes        1
+                              12    Male           0             1       never sm      0
+                              13    Female         0             1       smokes        1
+                              14    Female         1             0       formerly      0
+                              15    Male           0             0       formerly      0
+                              16    Female         0             0       smokes        0
+                              17    Male           1             0       smokes        0
+                              18    Male           0             0       never sm      0
+                              19    Male           0             0       never sm      0
+                              20    Male           1             0       smokes        0
+                              21    Female         1             0       never sm      1
+                              22    Female         1             1       smokes        0
+                              23    Male           0             0       smokes        1
+                              24    Male           0             0       smokes        0
+                              25    Male           0             0       smokes        0
+                              26    Male           0             0       smokes        0
+                              27    Male           0             1       formerly      0
+                              28    Female         0             0       never sm      0
+                              29    Female         0             0       smokes        1
+                              30    Female         0             0       formerly      0
+                              31    Male           1             0       smokes        0
+                              32    Female         0             1       smokes        0
+                              33    Female         0             0       formerly      0
+                              34    Male           0             1       formerly      1
+                              35    Female         0             0       never sm      0
+                              36    Male           0             1       formerly      0
+                              37    Male           0             0       smokes        0
+                              38    Female         0             1       formerly      0
+                              39    Female         1             1       formerly      0
+                              40    Male           1             0       never sm      0
+                              41    Male           0             1       never sm      0
+                              42    Female         1             0       never sm      0
+                              43    Male           0             0       never sm      1
+                              44    Male           0             1       smokes        0
+                              45    Female         1             1       formerly      0
+                              46    Female         1             0       never sm      0
+
+                                                Stat669 --- Afaf Alharbi         04:27 Wednesday, December 2, 2026     4
+                                                      PROJECT --- 
+                    First Part:Table to Study The Association between Smoking Status & having Stroke 
+
+                                                   The FREQ Procedure
+
+                                           Table of smoking_status by stroke
+
+                                          smoking_status     stroke
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |0       |1       |  Total
+                                          ---------+--------+--------+
+                                          formerly |     12 |      1 |     13
+                                                   |  26.09 |   2.17 |  28.26
+                                                   |  92.31 |   7.69 |
+                                                   |  32.43 |  11.11 |
+                                          ---------+--------+--------+
+                                          never sm |     14 |      2 |     16
+                                                   |  30.43 |   4.35 |  34.78
+                                                   |  87.50 |  12.50 |
+                                                   |  37.84 |  22.22 |
+                                          ---------+--------+--------+
+                                          smokes   |     11 |      6 |     17
+                                                   |  23.91 |  13.04 |  36.96
+                                                   |  64.71 |  35.29 |
+                                                   |  29.73 |  66.67 |
+                                          ---------+--------+--------+
+                                          Total          37        9       46
+                                                      80.43    19.57   100.00
+
+                                                Stat669 --- Afaf Alharbi         04:27 Wednesday, December 2, 2026     5
+                                                      PROJECT --- 
+        Third Part:Table to Study The Association between Smoking Status & having Stroke with respect to Gender 
+
+---------------------------------------------------- gender=Female -----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                           Table of smoking_status by stroke
+
+                                          smoking_status     stroke
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |0       |1       |  Total
+                                          ---------+--------+--------+
+                                          formerly |      7 |      0 |      7
+                                                   |  35.00 |   0.00 |  35.00
+                                                   | 100.00 |   0.00 |
+                                                   |  43.75 |   0.00 |
+                                          ---------+--------+--------+
+                                          never sm |      6 |      1 |      7
+                                                   |  30.00 |   5.00 |  35.00
+                                                   |  85.71 |  14.29 |
+                                                   |  37.50 |  25.00 |
+                                          ---------+--------+--------+
+                                          smokes   |      3 |      3 |      6
+                                                   |  15.00 |  15.00 |  30.00
+                                                   |  50.00 |  50.00 |
+                                                   |  18.75 |  75.00 |
+                                          ---------+--------+--------+
+                                          Total          16        4       20
+                                                      80.00    20.00   100.00
+
+                                                Stat669 --- Afaf Alharbi         04:27 Wednesday, December 2, 2026     6
+                                                      PROJECT --- 
+        Third Part:Table to Study The Association between Smoking Status & having Stroke with respect to Gender 
+
+----------------------------------------------------- gender=Male ------------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                           Table of smoking_status by stroke
+
+                                          smoking_status     stroke
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |0       |1       |  Total
+                                          ---------+--------+--------+
+                                          formerly |      5 |      1 |      6
+                                                   |  19.23 |   3.85 |  23.08
+                                                   |  83.33 |  16.67 |
+                                                   |  23.81 |  20.00 |
+                                          ---------+--------+--------+
+                                          never sm |      8 |      1 |      9
+                                                   |  30.77 |   3.85 |  34.62
+                                                   |  88.89 |  11.11 |
+                                                   |  38.10 |  20.00 |
+                                          ---------+--------+--------+
+                                          smokes   |      8 |      3 |     11
+                                                   |  30.77 |  11.54 |  42.31
+                                                   |  72.73 |  27.27 |
+                                                   |  38.10 |  60.00 |
+                                          ---------+--------+--------+
+                                          Total          21        5       26
+                                                      80.77    19.23   100.00
+
+                                                Stat669 --- Afaf Alharbi         04:27 Wednesday, December 2, 2026     7
+                                                      PROJECT --- 
+      Third Part:Table to Study The Association between Smoking Status & having Stroke with respect to Hypertension
+
+---------------------------------------------------- hypertension=0 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                           Table of smoking_status by stroke
+
+                                          smoking_status     stroke
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |0       |1       |  Total
+                                          ---------+--------+--------+
+                                          formerly |      8 |      1 |      9
+                                                   |  25.00 |   3.13 |  28.13
+                                                   |  88.89 |  11.11 |
+                                                   |  33.33 |  12.50 |
+                                          ---------+--------+--------+
+                                          never sm |      9 |      1 |     10
+                                                   |  28.13 |   3.13 |  31.25
+                                                   |  90.00 |  10.00 |
+                                                   |  37.50 |  12.50 |
+                                          ---------+--------+--------+
+                                          smokes   |      7 |      6 |     13
+                                                   |  21.88 |  18.75 |  40.63
+                                                   |  53.85 |  46.15 |
+                                                   |  29.17 |  75.00 |
+                                          ---------+--------+--------+
+                                          Total          24        8       32
+                                                      75.00    25.00   100.00
+
+                                                Stat669 --- Afaf Alharbi         04:27 Wednesday, December 2, 2026     8
+                                                      PROJECT --- 
+      Third Part:Table to Study The Association between Smoking Status & having Stroke with respect to Hypertension
+
+---------------------------------------------------- hypertension=1 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                           Table of smoking_status by stroke
+
+                                          smoking_status     stroke
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |0       |1       |  Total
+                                          ---------+--------+--------+
+                                          formerly |      4 |      0 |      4
+                                                   |  28.57 |   0.00 |  28.57
+                                                   | 100.00 |   0.00 |
+                                                   |  30.77 |   0.00 |
+                                          ---------+--------+--------+
+                                          never sm |      5 |      1 |      6
+                                                   |  35.71 |   7.14 |  42.86
+                                                   |  83.33 |  16.67 |
+                                                   |  38.46 | 100.00 |
+                                          ---------+--------+--------+
+                                          smokes   |      4 |      0 |      4
+                                                   |  28.57 |   0.00 |  28.57
+                                                   | 100.00 |   0.00 |
+                                                   |  30.77 |   0.00 |
+                                          ---------+--------+--------+
+                                          Total          13        1       14
+                                                      92.86     7.14   100.00
+
+                                                Stat669 --- Afaf Alharbi         04:27 Wednesday, December 2, 2026     9
+                                                      PROJECT --- 
+     Third Part:Table to Study The Association between Smoking Status & having Stroke with respect to Heart disease
+
+--------------------------------------------------- heart_disease=0 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                           Table of smoking_status by stroke
+
+                                          smoking_status     stroke
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |0       |1       |  Total
+                                          ---------+--------+--------+
+                                          formerly |      7 |      0 |      7
+                                                   |  22.58 |   0.00 |  22.58
+                                                   | 100.00 |   0.00 |
+                                                   |  28.00 |   0.00 |
+                                          ---------+--------+--------+
+                                          never sm |     10 |      2 |     12
+                                                   |  32.26 |   6.45 |  38.71
+                                                   |  83.33 |  16.67 |
+                                                   |  40.00 |  33.33 |
+                                          ---------+--------+--------+
+                                          smokes   |      8 |      4 |     12
+                                                   |  25.81 |  12.90 |  38.71
+                                                   |  66.67 |  33.33 |
+                                                   |  32.00 |  66.67 |
+                                          ---------+--------+--------+
+                                          Total          25        6       31
+                                                      80.65    19.35   100.00
+
+                                                Stat669 --- Afaf Alharbi         04:27 Wednesday, December 2, 2026    10
+                                                      PROJECT --- 
+     Third Part:Table to Study The Association between Smoking Status & having Stroke with respect to Heart disease
+
+--------------------------------------------------- heart_disease=1 ----------------------------------------------------
+
+                                                   The FREQ Procedure
+
+                                           Table of smoking_status by stroke
+
+                                          smoking_status     stroke
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |0       |1       |  Total
+                                          ---------+--------+--------+
+                                          formerly |      5 |      1 |      6
+                                                   |  33.33 |   6.67 |  40.00
+                                                   |  83.33 |  16.67 |
+                                                   |  41.67 |  33.33 |
+                                          ---------+--------+--------+
+                                          never sm |      4 |      0 |      4
+                                                   |  26.67 |   0.00 |  26.67
+                                                   | 100.00 |   0.00 |
+                                                   |  33.33 |   0.00 |
+                                          ---------+--------+--------+
+                                          smokes   |      3 |      2 |      5
+                                                   |  20.00 |  13.33 |  33.33
+                                                   |  60.00 |  40.00 |
+                                                   |  25.00 |  66.67 |
+                                          ---------+--------+--------+
+                                          Total          12        3       15
+                                                      80.00    20.00   100.00
+
